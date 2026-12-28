@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Styling Task</title>
+  <style>
+    /* Heading styling */
+    h1 {
+      color: Orange;
+      text-align: center;
+      background-color: DodgerBlue;
+      border: 2px solid Tomato;
+    }
+
+    /* Paragraph background */
+    p {
+      background-color: Violet;
+    }
+
+    /* Page background */
+    body {
+      background-color: lightblue;
+    }
+
+    /* Border-image examples */
+    #borderimg1 {
+      border: 10px solid transparent;
+      padding: 15px;
+      border-image: url("border.png") 50 round;
+    }
+
+    #borderimg2 {
+      border: 10px solid transparent;
+      padding: 15px;
+      border-image: url("border.png") 20% round;
+    }
+
+    #borderimg3 {
+      border: 10px solid transparent;
+      padding: 15px;
+      border-image: url("border.png") 30% round;
+    }
+
+    /* Text transformation classes */
+    .a {
+      text-transform: uppercase;
+    }
+
+    .b {
+      text-transform: lowercase;
+    }
+
+    .c {
+      text-transform: capitalize;
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to CSS Styling Exercise</h1>
+
+  <p id="borderimg1">
+    First sample paragraph demonstrating border-image with a numeric slice value.
+  </p>
+
+  <p id="borderimg2">
+    Second sample paragraph demonstrating border-image with a percentage slice value.
+  </p>
+
+  <img id="borderimg3" src="Mountain.png" alt="Mountains" width="300" height="200">
+
+  <div class="a">Thank You</div>
+  <div class="b">Thank You</div>
+  <div class="c">Thank You</div>
+</body>
+</html>
